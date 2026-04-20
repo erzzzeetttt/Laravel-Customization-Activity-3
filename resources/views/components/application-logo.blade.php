@@ -1,0 +1,1 @@
+<img src="{{ asset('images/e commerce.png') }}" alt="System Logo" style="height: 50px; width: auto;">
